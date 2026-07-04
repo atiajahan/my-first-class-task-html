@@ -1,0 +1,7 @@
+echo "# task1-task2-git" >> README.md
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/atiajahan/task1-task2-git.git
+git push -u origin main
